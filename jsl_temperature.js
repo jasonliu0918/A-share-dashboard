@@ -1,1 +1,1 @@
-window.JSL_TEMPERATURE = {"temperature":18.01,"priceDate":"2026-12-10","medianPb":2.26,"medianPe":21.06,"medianPeTemperature":7.19,"fetchedAt":"2026-12-11 01:58:31"};
+window.JSL_TEMPERATURE = {"temperature":18.5,"priceDate":"2026-12-11","medianPb":2.27,"medianPe":21.28,"medianPeTemperature":7.95,"fetchedAt":"2026-12-11 12:08:05"};
